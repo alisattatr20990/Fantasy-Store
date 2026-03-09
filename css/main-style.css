@@ -1,0 +1,177 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap');
+
+@font-face {
+    font-family: 'MyCairo';
+    src: url('/Fonts/static/Cairo-Light.ttf') format('truetype');
+    font-weight: 300;
+}
+
+@font-face {
+    font-family: 'MyCairo';
+    src: url('/Fonts/static/Cairo-Regular.ttf') format('truetype');
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: 'MyCairo';
+    src: url('/Fonts/static/Cairo-Bold.ttf') format('truetype');
+    font-weight: 700;
+}
+
+@font-face {
+    font-family: 'MyCairo';
+    src: url('/Fonts/static/Cairo-Black.ttf') format('truetype');
+    font-weight: 900;
+}
+
+body {
+    height: auto;
+    font-family: 'MyCairo', sans-serif;
+}
+
+/* --- Navbar Custom Hover Styles --- */
+
+/* 1. Logo (Fantasy Word) Hover Effect */
+.logo-link .logo-text {
+    transition: color 0.3s ease-in-out; /* Smooth color change for branding */
+}
+
+.logo-link:hover .logo-text {
+    color: #e2cf00 !important; /* Changes logo color to gold on hover */
+}
+
+/* 2. Target the nav-links inside the header */
+.nav-item .nav-link {
+    position: relative;
+    transition: color 0.3s ease-in-out; /* Smooth color change */
+}
+
+/* Hover effect: change text color to yellow/gold */
+.nav-item .nav-link:hover {
+    color: #e2cf00 !important; /* Your specific yellow color */
+}
+
+/* Optional: Add an animated underline effect on hover */
+.nav-item .nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 5px;
+    left: 50%;
+    background-color: #e2cf00;
+    transition: all 0.3s ease-in-out;
+    transform: translateX(-50%);
+}
+
+.nav-item .nav-link:hover::after {
+    width: 70%; /* Line appears and grows to 70% width on hover */
+}
+
+/* 3. Shopping Cart Hover */
+.navbar-brand.text-dark:hover {
+    color: #e2cf00 !important; /* Cart turns yellow on hover too */
+    transform: scale(1.1); /* Slight zoom effect */
+    transition: 0.3s;
+}
+
+.brand-costmize {
+    color: #000000;
+    font-size: 1.5rem;
+}
+.brand-costmize ,.hover-color:hover{
+    color: #ffc107;
+}
+.hero-baner {
+    background-image: url(/images/hero-banner-fpZe68zvQNdD4zU8yDvUJo.webp);
+    background-size: cover;
+    background-position: 40%;
+    padding: 11em 0;
+}
+
+
+.custom-product-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    direction: rtl;
+}
+
+.custom-product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1) !important;
+}
+
+.custom-product-card .position-relative img:hover {
+
+    transition: transform 0.5s ease;
+}
+
+.position-relative.zoom-img.overflow-hidden:hover {
+    transform: scale(1.1);
+}
+
+.text-warning {
+    color: #ffc107 !important;
+}
+
+
+
+.claint-page{
+    background-color: #F5F5F0;
+}
+
+/* --- Footer Link Hover Styles --- */
+
+/* Target links inside the footer that don't have a specific class */
+footer a {
+    /* Smooth transition for all property changes */
+    transition: all 0.3s ease-in-out;
+    display: inline-block; /* Allows transformation like scaling or moving */
+}
+
+/* Hover effect for text links (Quick Links) */
+footer ul li a:hover {
+    color: #d4af37 !important; /* Changes text color to your Gold color */
+    transform: translateX(-8px); /* Moves text slightly to the left (RTL support) */
+    text-shadow: 0px 0px 8px rgba(212, 175, 55, 0.4); /* Subtle glow effect */
+}
+/* --- Styling to fix images without distortion (Cropped look) --- */
+.zoom-img {
+    /* 1. Ensure the image fills its container (the position-relative div) */
+    width: 100%;
+    /* 2. Set a fixed height for all images, just like your original code */
+    height: 300px;
+    /* 3. The magic property: Crooked (fills space, cuts excess, NO distortion) */
+    object-fit: cover;
+    /* 4. Center the most important part of the product in the crop */
+    object-position: center;
+}
+/* --- Social Media Icons Hover --- */
+
+/* Target font-awesome icons inside the 'Follow Us' section */
+footer .fa-brands:hover, 
+footer .fa-solid:hover, 
+footer .fa-regular:hover {
+    color: #d4af37 !important; /* Icon turns Gold */
+    transform: translateY(-5px) scale(1.2); /* Icon jumps up and grows slightly */
+    cursor: pointer;
+}
+
+/* --- Optional: Add a subtle underline animation for links --- */
+footer ul li a {
+    position: relative;
+}
+
+footer ul li a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 1px;
+    bottom: 0;
+    right: 0;
+    background-color: #d4af37;
+    transition: width 0.3s ease;
+}
+
+footer ul li a:hover::after {
+    width: 100%; /* Line slides out from right to left on hover */
+}
